@@ -10,22 +10,22 @@ export const producto = {
   imagenes: [
     {
       id: 1,
-      url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80',
+      url: 'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=900&q=80',
       alt: 'Auriculares Nova Pro ANC vista principal',
     },
     {
       id: 2,
-      url: 'https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=900&q=80',
+      url: 'https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=900&q=80',
       alt: 'Auriculares Nova Pro ANC vista lateral',
     },
     {
       id: 3,
-      url: 'https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=900&q=80',
+      url: 'https://images.unsplash.com/photo-1577174881658-0f30ed549adc?auto=format&fit=crop&w=900&q=80',
       alt: 'Auriculares Nova Pro ANC detalle de diadema y almohadillas',
     },
     {
       id: 4,
-      url: 'https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=80',
+      url: 'https://images.unsplash.com/photo-1545127398-14699f92334b?auto=format&fit=crop&w=900&q=80',
       alt: 'Auriculares Nova Pro ANC sobre escritorio',
     },
   ],
